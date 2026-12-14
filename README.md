@@ -1,61 +1,31 @@
 # John Adel
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=750&lines=Computer+Science+Student;Flutter+Developer;Machine+Learning+Enthusiast;Deep+Learning+%26+Computer+Vision;Problem+Solver)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=750&lines=Flutter+Developer;Mobile+App+Developer;Computer+Science+Student;Machine+Learning+Enthusiast;Problem+Solver)](https://git.io/typing-svg)
 
 ---
 
 ## About Me
 
-Computer Science student at **Benha University** with a strong interest in **Software Development and Artificial Intelligence**.
+Flutter developer and Computer Science student at **Benha University**, building production-ready mobile apps for **Android, iOS, and Web** with clean, maintainable code.
 
-I work with **Flutter, Machine Learning, Deep Learning, NLP, and Computer Vision**, focusing on building practical applications and intelligent systems with clean and maintainable code.
+I specialize in **Flutter & Dart** with **Bloc/Cubit**, **Clean Architecture**, **Firebase**, and **REST API** integration. I also work with **Machine Learning, Deep Learning, NLP, and Computer Vision**.
 
-- Flutter & Mobile App Development
-- Machine Learning & Deep Learning
-- Computer Vision & NLP
-- Problem Solving & Data Structures
-- Software Engineering
+- 📱 Flutter & Mobile App Development
+- 🔥 Firebase & REST API Integration
+- 🤖 Machine Learning & Deep Learning
+- 👁️ Computer Vision & NLP
+- 🧩 Problem Solving & Data Structures
 
 ---
 
-## AI & Machine Learning
+## 🚀 Featured Project
 
-### Machine Learning
+### [THEHAMMER Docs](https://github.com/johnadelm23-beep/thehammer_docs)
+An Arabic Flutter app that generates official company document PDFs from templates — fill a form, preview, save, share, and print. Runs on Android, iOS, and Web with offline local storage, document history with search, and saved-project autocomplete.
 
-- Supervised & Unsupervised Learning
-- Classification, Regression & Clustering
-- Data Preprocessing & Feature Engineering
-- Model Training & Evaluation
-- Scikit-learn
-- Pandas
-- NumPy
-- Matplotlib
+**▶️ Live demo:** [thehammer-docs.pages.dev](https://thehammer-docs.pages.dev/)
 
-### Deep Learning
-
-- Artificial Neural Networks (ANN)
-- Convolutional Neural Networks (CNN)
-- TensorFlow & Keras
-- Model Training & Evaluation
-- Optimization & Regularization
-
-### Computer Vision
-
-- Image Processing
-- Image Classification
-- CNN Architectures
-- Feature Extraction
-- OpenCV
-- TensorFlow / Keras
-
-### Natural Language Processing
-
-- Text Preprocessing
-- Tokenization
-- Stopword Removal
-- TF-IDF
-- Text Classification
-- Scikit-learn
+**Stack:** Flutter · Dart · Bloc/Cubit · Clean Architecture · SQLite · PDF generation
 
 ---
 
@@ -73,10 +43,19 @@ I work with **Flutter, Machine Learning, Deep Learning, NLP, and Computer Vision
 
 ---
 
+## AI & Machine Learning
+
+- **Machine Learning:** Supervised & Unsupervised Learning, Classification, Regression & Clustering, Feature Engineering — Scikit-learn, Pandas, NumPy, Matplotlib
+- **Deep Learning:** ANN, CNN — TensorFlow & Keras
+- **Computer Vision:** Image Processing & Classification — OpenCV, TensorFlow/Keras
+- **NLP:** Tokenization, TF-IDF, Text Classification — Scikit-learn
+
+---
+
 ## Programming Languages
 
-- Python
 - Dart
+- Python
 - C++
 - Java
 - SQL
@@ -86,22 +65,12 @@ I work with **Flutter, Machine Learning, Deep Learning, NLP, and Computer Vision
 ## Tools & Technologies
 
 - Git & GitHub
-- Jupyter Notebook
-- Google Colab
 - VS Code
 - Android Studio
 - Postman
 - Firebase
-
----
-
-## Computer Science
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Problem Solving
-- Database Fundamentals
-- Software Engineering
+- Jupyter Notebook
+- Google Colab
 
 ---
 
@@ -134,18 +103,19 @@ I work with **Flutter, Machine Learning, Deep Learning, NLP, and Computer Vision
 
 ## Current Focus
 
+- Production-Ready Flutter Applications
 - Machine Learning & Deep Learning
 - Computer Vision
 - Natural Language Processing
-- Production-Ready Flutter Applications
 - Data Structures & Algorithms
-- Software Engineering
 
 ---
 
 ## Connect With Me
 
 **LinkedIn:** [John Adel](https://www.linkedin.com/in/john-adel-498910328)
+
+**Mostaql:** [johnadel_3](https://mostaql.com/u/johnadel_3)
 
 **GitHub:** [johnadelm23-beep](https://github.com/johnadelm23-beep)
 
