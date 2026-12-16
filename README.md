@@ -18,17 +18,6 @@ I specialize in **Flutter & Dart** with **Bloc/Cubit**, **Clean Architecture**, 
 
 ---
 
-## 🚀 Featured Project
-
-### [THEHAMMER Docs](https://github.com/johnadelm23-beep/thehammer_docs)
-An Arabic Flutter app that generates official company document PDFs from templates — fill a form, preview, save, share, and print. Runs on Android, iOS, and Web with offline local storage, document history with search, and saved-project autocomplete.
-
-**▶️ Live demo:** [thehammer-docs.pages.dev](https://thehammer-docs.pages.dev/)
-
-**Stack:** Flutter · Dart · Bloc/Cubit · Clean Architecture · SQLite · PDF generation
-
----
-
 ## Mobile Development
 
 - Flutter & Dart
